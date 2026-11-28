@@ -1,0 +1,1 @@
+• Se añadió la verificación `distributionSha256Sum` para el *wrapper* de Gradle, con el fin de reforzar la seguridad de la cadena de suministro en el proceso de compilación.

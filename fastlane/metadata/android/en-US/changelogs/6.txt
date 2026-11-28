@@ -1,0 +1,1 @@
+• Added Gradle wrapper distributionSha256Sum verification for supply-chain build security.
